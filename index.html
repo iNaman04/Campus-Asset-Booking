@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Campus Asset Booking</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <h1>Campus Asset Booking Platform</h1>
+      <p class="subtitle">Prime Focus: Availability Checks | Secondary Focus: Conflict Checks</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="panel">
+      <h2>1) Check Availability</h2>
+      <form id="availability-form" class="grid-form">
+        <label>
+          Asset
+          <select id="asset" required></select>
+        </label>
+        <label>
+          Date
+          <input type="date" id="date" required>
+        </label>
+        <label>
+          Start Time
+          <input type="time" id="start-time" required>
+        </label>
+        <label>
+          End Time
+          <input type="time" id="end-time" required>
+        </label>
+        <button type="submit" class="btn primary">Check Availability</button>
+      </form>
+      <div id="availability-result" class="status-card neutral">Pick details and run an availability check.</div>
+    </section>
+
+    <section class="panel">
+      <h2>2) Create Booking</h2>
+      <form id="booking-form" class="grid-form">
+        <label>
+          Requester Name
+          <input type="text" id="requester" placeholder="e.g., Naman Sharma" required>
+        </label>
+        <label>
+          Department
+          <input type="text" id="department" placeholder="e.g., Computer Science" required>
+        </label>
+        <button type="submit" class="btn success">Book Asset</button>
+      </form>
+      <div id="booking-result" class="status-card neutral">Booking outcome will appear here.</div>
+    </section>
+
+    <section class="panel">
+      <h2>Asset Schedule (Conflict Visibility)</h2>
+      <div id="schedule"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Built with pure HTML, CSS, and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
